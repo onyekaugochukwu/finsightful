@@ -1,0 +1,7 @@
+streamlit
+langchain
+openai
+faiss-cpu
+tiktoken
+ixbrlparse
+langchain_community
